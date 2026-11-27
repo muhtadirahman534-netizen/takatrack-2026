@@ -44,11 +44,6 @@ HTML, CSS, JavaScript (ES6+), Service Worker, Web App Manifest, `localStorage`�
 ![Dashboard](dashboard.jpeg)
 ![Analytics](analytics.jpeg)
 
-```markdown
-![Dashboard](screenshots/dashboard.png)
-![Analytics](screenshots/analytics.png)
-```
-
 ## টিম
 
 - **Muhtadi Rahman** — টিম লিডার (একা অংশগ্রহণ)
