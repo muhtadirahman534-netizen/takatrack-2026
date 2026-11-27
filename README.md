@@ -55,5 +55,5 @@ HTML, CSS, JavaScript (ES6+), Service Worker, Web App Manifest, `localStorage`�
 ## লিংক
 
 - GitHub: https://github.com/muhtadirahman534-netizen/takatrack-2026
-- Live (Vercel): _deploy-এর পর এখানে Vercel link দিন_
+- Live (Vercel): https://takatrack-2026.vercel.app
 - Android APK: `apk/TakaTrack.apk`
