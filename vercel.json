@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/apk/TakaTrack.apk", "destination": "/TakaTrack.apk" },
+    { "source": "/apk/TakaTrack.aab", "destination": "/TakaTrack.aab" },
+    { "source": "/.well-known/assetlinks.json", "destination": "/assetlinks.json" }
+  ]
+}
