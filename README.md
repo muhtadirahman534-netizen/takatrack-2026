@@ -41,7 +41,8 @@ HTML, CSS, JavaScript (ES6+), Service Worker, Web App Manifest, `localStorage`�
 
 ## স্ক্রিনশট
 
-> ডেমো/সাবমিশনের জন্য ২টি স্ক্রিনশট `screenshots/` ফোল্ডারে রাখুন, তারপর নিচের লাইনগুলো আনকমেন্ট করুন।
+![Dashboard](screenshots/dashboard.jpeg)
+![Analytics](screenshots/analytics.jpeg)
 
 ```markdown
 ![Dashboard](screenshots/dashboard.png)
