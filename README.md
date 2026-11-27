@@ -41,8 +41,8 @@ HTML, CSS, JavaScript (ES6+), Service Worker, Web App Manifest, `localStorage`�
 
 ## স্ক্রিনশট
 
-![Dashboard](screenshots/dashboard.jpeg)
-![Analytics](screenshots/analytics.jpeg)
+![Dashboard](dashboard.jpeg)
+![Analytics](analytics.jpeg)
 
 ```markdown
 ![Dashboard](screenshots/dashboard.png)
